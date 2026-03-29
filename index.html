@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Lac Sanskriti</title>
+    <meta name="description" content="Discover the rich Indian heritage of Lac extraction, artisan craftsmanship, and vibrant lacquerware like bangles and decorative pieces.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="#home-section" class="nav-link">Home</a></li>
+            <li><a href="#products-section" class="nav-link">Products</a></li>
+            <li><a href="#about-section" class="nav-link">About</a></li>
+            <li><a href="#gallery-section" class="nav-link">Gallery</a></li>
+        </ul>
+    </nav>
+    <header class="hero" id="home-section">
+        <div class="hero-content">
+            <h1>The Lac Sanskriti</h1>
+            <p>A journey from organic resin to vibrant, handcrafted masterpieces.</p>
+            <p class="hero-subtitle">Explore the ancient Indian tradition of Lacquerware. Witness how nature's raw resin translates into breathtaking jewelry, exquisite bangles, and timeless sculptural art through the hands of master artisans.</p>
+            <button id="explore-btn">Explore the Craft</button>
+        </div>
+    </header>
+
+    <section class="container products-section" id="products-section">
+        <h2 class="section-title">Products & The Process</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="images/bangles.jpg" alt="Lac Bangles">
+                <div class="product-info">
+                    <h3>Lac Bangles</h3>
+                    <p>The hallmark of Lac art. Warm resin is rolled, shaped, and delicately adorned with mirrors and crystals to create vibrant, continuous bands traditionally worn during celebrations.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/8c.jpg" alt="Lac Jewelry & Earrings">
+                <div class="product-info">
+                    <h3>Jewelry & Earrings</h3>
+                    <p>Intricate, lightweight, and incredibly colorful. Artisans press gemstones into the warm lac to create beautiful earrings, necklaces, and pendants reflecting diverse cultural patterns.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/maker.jpg" alt="The Making Process">
+                <div class="product-info">
+                    <h3>How It's Made</h3>
+                    <p>The sticklac resin is melted over warm coals, blended with vibrant natural dyes, and skillfully kneaded by hand. Timing, temperature, and immense dexterity are critical to mold the perfect shape.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container about-section" id="about-section">
+        <div class="section-divider"></div>
+        <h2 class="section-title">About Lac</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p><strong>Lac</strong> is a natural resin secreted by tiny scale insects (<em>Laccifer lacca</em>) that thrive on certain host trees like Palash, Kusum, and Ber in India. This remarkable organic substance is scraped from the branches, purified, and transformed into the vibrant, beautiful material we know today.</p>
+                <p>For centuries, Indian artisans have mastered the craft of heating, coloring, and shaping this malleable resin. From the iconic, colorful bangles worn during festivals and weddings, to intricate decorative pieces, Lacquerware is deeply intertwined with Indian tradition, symbolizing auspiciousness and unparalleled artistry.</p>
+            </div>
+            <div class="about-stats">
+                <div class="stat-box">
+                    <h3>100%</h3>
+                    <p>Natural & Organic</p>
+                </div>
+                <div class="stat-box">
+                    <h3>Ancient</h3>
+                    <p>Heritage Craft</p>
+                </div>
+                <div class="stat-box">
+                    <h3>Vibrant</h3>
+                    <p>Endless Colors</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="container" id="gallery-section">
+        <div class="section-divider"></div>
+        <h2 class="section-title">Gallery</h2>
+        <div class="gallery" id="image-gallery">
+            <!-- Images will be injected here via JS for cleaner code and dynamic modal binding -->
+        </div>
+    </main>
+
+    <!-- Modal for Unique Animation/Information -->
+    <div class="modal" id="info-modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img id="modal-img" src="" alt="Expanded View">
+                </div>
+                <div class="modal-info">
+                    <h3 id="modal-title">Title</h3>
+                    <p id="modal-desc">Description goes here.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
